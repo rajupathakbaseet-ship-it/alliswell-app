@@ -836,7 +836,7 @@ async function loadGochar() {
 
 /* ---------- panchang ---------- */
 async function loadPanchang() {
-  const p = await getJSON(`${API}/panchang?lat=28.6139&lon=77.2090`, 'panchang');
+  const p = await getJSON(`${API}/panchang?lat=22.5726&lon=88.3639`, 'panchang');
   if (!p) { $('pan').innerHTML = '<div class="load">उपलब्ध नहीं</div>'; return null; }
   const rows = [
     ['वार', p.vaar], ['तिथि', `${p.tithi?.paksha || ''} ${p.tithi?.name || ''}`], ['नक्षत्र', p.nakshatra?.name],
